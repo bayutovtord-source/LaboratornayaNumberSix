@@ -1,0 +1,116 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.17.0.0
+Copyright (C) 2015 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: Ass -fucking, »‰Ë Ì‡ ıÛÈ!, LIC=P6FX7-ERUH2-F0FN5-GDIT7-ZEPBM-PMH9X
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.17
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 1 (build 61)
+Assembler:       Armasm.exe V5.06 update 1 (build 61)
+Linker/Locator:  ArmLink.exe V5.06 update 1 (build 61)
+Library Manager: ArmAr.exe V5.06 update 1 (build 61)
+Hex Converter:   FromElf.exe V5.06 update 1 (build 61)
+CPU DLL:         SARMCM3.DLL V5.17
+Dialog DLL:      DCM.DLL V1.13.4.0
+Target DLL:      Segger\JL2CM3.dll V2.99.16.0
+Dialog DLL:      TCM.DLL V1.14.6.0
+ 
+<h2>Project:</h2>
+D:\PR_MutChek\UART\uart.uvprojx
+Project File Date:  02/28/2022
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 1 (build 61)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Rebuild target 'Target 1'
+compiling main.c...
+compiling text.c...
+compiling hardw.c...
+hardw.c(168): warning:  #188-D: enumerated type mixed with another type
+  		if ((PORT_ReadInputDataBit(
+EYS_PORT, key)) == RESET) 
+hardw.c: 1 warning, 0 errors
+compiling Font_6x8.c...
+assembling startup_MDR1901VC1T.S...
+compiling lcd.c...
+compiling system_MDR1901VC1T.c...
+compiling MDR32F9Qx_adc.c...
+compiling MDR32F9Qx_dac.c...
+compiling MDR32F9Qx_dsp.c...
+compiling MDR32F9Qx_port.c...
+compiling MDR32F9Qx_rst_clk.c...
+compiling MDR32F9Qx_timer.c...
+compiling MDR32F9Qx_uart.c...
+linking...
+Program Size: Code=5080 RO-data=1776 RW-data=88 ZI-data=5344  
+".\Objects\emp.axf" - 0 Error(s), 1 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                https://ic.milandr.ru/soft/Keil.MDR1986BExx.2.0.3.pack
+                Keil::Device:Startup:2.0.3
+                Milandr MDR1986BExx Series Device Support, Drivers and Examples
+   * Component: Startup Version: 2.0.3
+   * Component: ADC Version: 2.0.3
+   * Component: RST_CLK Version: 2.0.3
+   * Component: PORT Version: 2.0.3
+   * Component: UART Version: 2.0.3
+   * Component: DAC Version: 2.0.3
+   * Component: TIMER Version: 2.0.3
+   * Component: DSP Version: 2.0.3
+
+<h2>Collection of Component include folders:</h2>
+  D:\PR_MutChek\UART\RTE
+  D:\PR_MutChek\UART\RTE\Device\MDR1901VC1
+  C:\Keil_v5\ARM\PACK\Keil\MDR1986BExx\2.0.3\Libraries\CMSIS\MDR32Fx\CoreSupport\CM3
+  C:\Keil_v5\ARM\PACK\Keil\MDR1986BExx\2.0.3\Libraries\CMSIS\MDR32Fx\DeviceSupport\MDR1901VC1T\inc
+  C:\Keil_v5\ARM\PACK\Keil\MDR1986BExx\2.0.3\Libraries\SPL\MDR32Fx\inc
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: Keil::Device:Startup:2.0.3
+      Include file:  Libraries\CMSIS\MDR32Fx\CoreSupport\CM3\core_cm3.h
+      Include file:  Libraries\CMSIS\MDR32Fx\DeviceSupport\MDR1901VC1T\inc\MDR1901VC1T.h
+      Include file:  Libraries\SPL\MDR32Fx\inc\IRQ_Handler_Template\MDR1901VC1_IT.h
+      Source file:   Libraries\SPL\MDR32Fx\src\IRQ_Handler_Template\MDR1901VC1_IT.c
+      Source file:   Libraries\CMSIS\MDR32Fx\DeviceSupport\MDR1901VC1T\startup\arm\startup_MDR1901VC1T.S
+      Source file:   Libraries\CMSIS\MDR32Fx\DeviceSupport\MDR1901VC1T\startup\arm\system_MDR1901VC1T.c
+      Include file:  Libraries\CMSIS\MDR32Fx\DeviceSupport\MDR1901VC1T\startup\arm\system_MDR1901VC1T.h
+      Include file:  Libraries\SPL\MDR32Fx\MDR32F9Qx_config.h
+
+   * Component: Keil::Drivers:ADC:2.0.3
+      Source file:   Libraries\SPL\MDR32Fx\src\MDR32F9Qx_adc.c
+      Include file:  Libraries\SPL\MDR32Fx\inc\MDR32F9Qx_adc.h
+
+   * Component: Keil::Drivers:RST_CLK:2.0.3
+      Source file:   Libraries\SPL\MDR32Fx\src\MDR32F9Qx_rst_clk.c
+      Include file:  Libraries\SPL\MDR32Fx\inc\MDR32F9Qx_rst_clk.h
+
+   * Component: Keil::Drivers:PORT:2.0.3
+      Source file:   Libraries\SPL\MDR32Fx\src\MDR32F9Qx_port.c
+      Include file:  Libraries\SPL\MDR32Fx\inc\MDR32F9Qx_port.h
+
+   * Component: Keil::Drivers:UART:2.0.3
+      Include file:  Libraries\SPL\MDR32Fx\inc\MDR32F9Qx_uart.h
+      Source file:   Libraries\SPL\MDR32Fx\src\MDR32F9Qx_uart.c
+
+   * Component: Keil::Drivers:DAC:2.0.3
+      Source file:   Libraries\SPL\MDR32Fx\src\MDR32F9Qx_dac.c
+      Include file:  Libraries\SPL\MDR32Fx\inc\MDR32F9Qx_dac.h
+
+   * Component: Keil::Drivers:TIMER:2.0.3
+      Source file:   Libraries\SPL\MDR32Fx\src\MDR32F9Qx_timer.c
+      Include file:  Libraries\SPL\MDR32Fx\inc\MDR32F9Qx_timer.h
+
+   * Component: Keil::Drivers:DSP:2.0.3
+      Source file:   Libraries\SPL\MDR32Fx\src\MDR32F9Qx_dsp.c
+      Include file:  Libraries\SPL\MDR32Fx\inc\MDR32F9Qx_dsp.h
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>

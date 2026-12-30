@@ -1,0 +1,17 @@
+.\objects\text.o: LCD\text.c
+.\objects\text.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\text.o: LCD\lcd.h
+.\objects\text.o: C:\Users\Titov\AppData\Local\Arm\Packs\Keil\MDR1986BExx\2.0.3\Libraries\CMSIS\MDR32Fx\DeviceSupport\MDR1901VC1T\inc\MDR1901VC1T.h
+.\objects\text.o: .\RTE\Device\MDR1901VC1\MDR32F9Qx_config.h
+.\objects\text.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\text.o: .\RTE\_Target_1\RTE_Components.h
+.\objects\text.o: C:\Users\Titov\AppData\Local\Arm\Packs\Keil\MDR1986BExx\2.0.3\Libraries\CMSIS\MDR32Fx\DeviceSupport\MDR1901VC1T\inc\MDR1901VC1T.h
+.\objects\text.o: C:\Users\Titov\AppData\Local\Arm\Packs\Keil\MDR1986BExx\2.0.3\Libraries\CMSIS\MDR32Fx\CoreSupport\CM3\core_cm3.h
+.\objects\text.o: C:\Users\Titov\AppData\Local\Arm\Packs\Keil\MDR1986BExx\2.0.3\Libraries\CMSIS\MDR32Fx\CoreSupport\CM3\core_cmInstr.h
+.\objects\text.o: C:\Users\Titov\AppData\Local\Arm\Packs\Keil\MDR1986BExx\2.0.3\Libraries\CMSIS\MDR32Fx\CoreSupport\CM3\core_cmFunc.h
+.\objects\text.o: .\RTE\Device\MDR1901VC1\system_MDR1901VC1T.h
+.\objects\text.o: C:\Users\Titov\AppData\Local\Arm\Packs\Keil\MDR1986BExx\2.0.3\Libraries\SPL\MDR32Fx\inc\MDR32F9Qx_port.h
+.\objects\text.o: C:\Users\Titov\AppData\Local\Arm\Packs\Keil\MDR1986BExx\2.0.3\Libraries\SPL\MDR32Fx\inc\MDR32F9Qx_rst_clk.h
+.\objects\text.o: LCD\text.h
+.\objects\text.o: LCD\font_defs.h
+.\objects\text.o: LCD\types.h
